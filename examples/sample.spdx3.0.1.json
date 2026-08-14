@@ -1,0 +1,240 @@
+{
+  "@context": "https://spdx.org/rdf/3.0.1/spdx-context.jsonld",
+  "@graph": [
+    {
+      "type": "SpdxDocument",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-DOCUMENT",
+      "dataLicense": "https://spdx.org/licenses/CC0-1.0",
+      "element": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SBOM",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-ContainerImage-aaaa1111",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Application-bbbb2222",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Package-cccc3333",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Package-dddd4444",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-0",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-1",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-2",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-3",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-lic-0",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-lic-1",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-lic-2",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-lic-3",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#License-MIT",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#License-Apache-2.0",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Agent-Organization-acme",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Agent-Tool-trivy-0.51.2",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Agent-Organization-Acme-Corp"
+      ],
+      "profileConformance": [
+        "core",
+        "software",
+        "simpleLicensing"
+      ],
+      "rootElement": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SBOM"
+      ],
+      "creationInfo": "_:CreationInfo0",
+      "name": "registry.example.com/acme/widget@sha256:1111111111111111111111111111111111111111111111111111111111111111"
+    },
+    {
+      "type": "CreationInfo",
+      "@id": "_:CreationInfo0",
+      "created": "2026-01-15T09:00:00Z",
+      "createdBy": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Agent-Organization-acme"
+      ],
+      "createdUsing": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Agent-Tool-trivy-0.51.2"
+      ],
+      "specVersion": "3.0.1"
+    },
+    {
+      "type": "software_Sbom",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SBOM",
+      "software_sbomType": [
+        "analyzed"
+      ],
+      "element": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-ContainerImage-aaaa1111",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Application-bbbb2222",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Package-cccc3333",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Package-dddd4444",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-0",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-1",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-2",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-3",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-lic-0",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-lic-1",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-lic-2",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-lic-3",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#License-MIT",
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#License-Apache-2.0"
+      ],
+      "rootElement": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-ContainerImage-aaaa1111"
+      ],
+      "creationInfo": "_:CreationInfo0",
+      "name": "registry.example.com/acme/widget@sha256:1111111111111111111111111111111111111111111111111111111111111111"
+    },
+    {
+      "type": "Organization",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Agent-Organization-Acme-Corp",
+      "creationInfo": "_:CreationInfo0",
+      "name": "Acme Corp"
+    },
+    {
+      "type": "Organization",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Agent-Organization-acme",
+      "creationInfo": "_:CreationInfo0",
+      "name": "acme"
+    },
+    {
+      "type": "Tool",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Agent-Tool-trivy-0.51.2",
+      "creationInfo": "_:CreationInfo0",
+      "name": "trivy-0.51.2"
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#License-Apache-2.0",
+      "simplelicensing_licenseExpression": "Apache-2.0",
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#License-MIT",
+      "simplelicensing_licenseExpression": "MIT",
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Application-bbbb2222",
+      "software_attributionText": [
+        "Class: lang-pkgs",
+        "Type: gobinary"
+      ],
+      "software_primaryPurpose": "application",
+      "creationInfo": "_:CreationInfo0",
+      "name": "usr/bin/widget"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-ContainerImage-aaaa1111",
+      "software_packageUrl": "pkg:oci/widget@sha256%3A1111111111111111111111111111111111111111111111111111111111111111?arch=amd64",
+      "software_attributionText": [
+        "SchemaVersion: 2"
+      ],
+      "software_primaryPurpose": "container",
+      "creationInfo": "_:CreationInfo0",
+      "name": "registry.example.com/acme/widget@sha256:1111111111111111111111111111111111111111111111111111111111111111"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Package-cccc3333",
+      "software_packageUrl": "pkg:golang/github.com/acme/logger@v1.2.0",
+      "software_packageVersion": "v1.2.0",
+      "software_sourceInfo": "package found in: usr/bin/widget",
+      "software_primaryPurpose": "library",
+      "suppliedBy": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Agent-Organization-Acme-Corp",
+      "creationInfo": "_:CreationInfo0",
+      "name": "github.com/acme/logger",
+      "verifiedUsing": [
+        {
+          "type": "Hash",
+          "algorithm": "sha256",
+          "hashValue": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Package-dddd4444",
+      "software_packageUrl": "pkg:golang/github.com/acme/router@v0.9.1",
+      "software_packageVersion": "v0.9.1",
+      "software_sourceInfo": "package found in: usr/bin/widget",
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "github.com/acme/router"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-0",
+      "from": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-DOCUMENT",
+      "relationshipType": "describes",
+      "to": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-ContainerImage-aaaa1111"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-1",
+      "from": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-ContainerImage-aaaa1111",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Application-bbbb2222"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-2",
+      "from": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Application-bbbb2222",
+      "relationshipType": "dependsOn",
+      "to": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Package-cccc3333"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-3",
+      "from": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Application-bbbb2222",
+      "relationshipType": "dependsOn",
+      "to": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Package-dddd4444"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-lic-0",
+      "from": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Package-cccc3333",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#License-MIT"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-lic-1",
+      "from": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Package-cccc3333",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#License-MIT"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-lic-2",
+      "from": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Package-dddd4444",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#License-Apache-2.0"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#Relationship-lic-3",
+      "from": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#SPDXRef-Package-dddd4444",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000#License-Apache-2.0"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    }
+  ]
+}

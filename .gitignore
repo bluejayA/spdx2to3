@@ -1,0 +1,38 @@
+# --- secrets / credentials (never commit) ---
+.env
+.env.*
+*.env
+*secret*
+*credential*
+*token*
+*.pem
+*.key
+*.p12
+*.pfx
+session_*
+client_secret_*.json
+credentials.json
+token.json
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.uv/
+uv.lock
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- os / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.swp

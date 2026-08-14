@@ -1,0 +1,83 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "name": "registry.example.com/acme/widget@sha256:1111111111111111111111111111111111111111111111111111111111111111",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://example.com/spdx/acme-widget-0000aaaa-bbbb-cccc-dddd-eeeeffff0000",
+  "creationInfo": {
+    "created": "2026-01-15T09:00:00Z",
+    "creators": ["Organization: acme", "Tool: trivy-0.51.2"]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-ContainerImage-aaaa1111",
+      "name": "registry.example.com/acme/widget@sha256:1111111111111111111111111111111111111111111111111111111111111111",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "CONTAINER",
+      "attributionTexts": ["SchemaVersion: 2"],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:oci/widget@sha256%3A1111111111111111111111111111111111111111111111111111111111111111?arch=amd64"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Application-bbbb2222",
+      "name": "usr/bin/widget",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "APPLICATION",
+      "attributionTexts": ["Class: lang-pkgs", "Type: gobinary"]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cccc3333",
+      "name": "github.com/acme/logger",
+      "versionInfo": "v1.2.0",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "LIBRARY",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "supplier": "Organization: Acme Corp",
+      "sourceInfo": "package found in: usr/bin/widget",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/acme/logger@v1.2.0"
+        }
+      ],
+      "checksums": [
+        {"algorithm": "SHA256", "checksumValue": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-dddd4444",
+      "name": "github.com/acme/router",
+      "versionInfo": "v0.9.1",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "primaryPackagePurpose": "LIBRARY",
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "supplier": "NOASSERTION",
+      "sourceInfo": "package found in: usr/bin/widget",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/acme/router@v0.9.1"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {"spdxElementId": "SPDXRef-DOCUMENT", "relationshipType": "DESCRIBES", "relatedSpdxElement": "SPDXRef-ContainerImage-aaaa1111"},
+    {"spdxElementId": "SPDXRef-ContainerImage-aaaa1111", "relationshipType": "CONTAINS", "relatedSpdxElement": "SPDXRef-Application-bbbb2222"},
+    {"spdxElementId": "SPDXRef-Application-bbbb2222", "relationshipType": "DEPENDS_ON", "relatedSpdxElement": "SPDXRef-Package-cccc3333"},
+    {"spdxElementId": "SPDXRef-Application-bbbb2222", "relationshipType": "DEPENDS_ON", "relatedSpdxElement": "SPDXRef-Package-dddd4444"}
+  ]
+}
