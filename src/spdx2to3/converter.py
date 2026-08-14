@@ -175,6 +175,7 @@ def convert(src: dict[str, Any], *, sbom_type: str = "analyzed") -> tuple["m.SHA
     license_rels: list[Any] = []
     container_root = None
     rel_counter = 0
+    seen_ids: set[str] = set()  # guard against duplicate SPDXIDs in the source
 
     def build_hashes(entity: dict[str, Any]) -> list[Any]:
         hashes = []
@@ -188,6 +189,12 @@ def convert(src: dict[str, Any], *, sbom_type: str = "analyzed") -> tuple["m.SHA
 
     for pkg_src in src.get("packages", []):
         sid = eid(pkg_src["SPDXID"])
+        if sid in seen_ids:
+            # A duplicate SPDXID would collide into the same JSON-LD @id; keep the
+            # first occurrence and drop the rest so the output graph stays valid.
+            warnings["duplicate_spdxid"] += 1
+            continue
+        seen_ids.add(sid)
         purpose = PURPOSE_MAP.get(pkg_src.get("primaryPackagePurpose"))
         if pkg_src.get("primaryPackagePurpose") and purpose is None:
             warnings[f"purpose_unmapped:{pkg_src['primaryPackagePurpose']}"] += 1
@@ -250,8 +257,13 @@ def convert(src: dict[str, Any], *, sbom_type: str = "analyzed") -> tuple["m.SHA
     # -- Files (SPDX 2.x top-level "files"), if present ---------------------
     files: list[Any] = []
     for file_src in src.get("files", []):
+        fid = eid(file_src["SPDXID"])
+        if fid in seen_ids:
+            warnings["duplicate_spdxid"] += 1
+            continue
+        seen_ids.add(fid)
         fkwargs: dict[str, Any] = dict(
-            spdxId=eid(file_src["SPDXID"]), creationInfo=ci, name=file_src.get("fileName"),
+            spdxId=fid, creationInfo=ci, name=file_src.get("fileName"),
         )
         if file_src.get("copyrightText") not in _NULL_VALUES:
             fkwargs["software_copyrightText"] = file_src["copyrightText"]

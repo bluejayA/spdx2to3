@@ -96,3 +96,17 @@ def test_licenses_and_checksums_preserved(converted):
 def test_no_warnings_on_clean_input(converted):
     _, stats, _ = converted
     assert stats.warnings == {}
+
+
+def test_duplicate_spdxid_is_deduplicated(source):
+    # Some scanners (e.g. Trivy) can emit the same package twice with an
+    # identical SPDXID. The converter must keep one and warn, so the output
+    # graph never contains a colliding @id.
+    dup_src = json.loads(json.dumps(source))
+    dup_src["packages"].append(json.loads(json.dumps(dup_src["packages"][-1])))
+    objset, stats = convert(dup_src)
+    text = serialize(objset)
+    graph = json.loads(text)["@graph"]
+    pkg_ids = [e["spdxId"] for e in graph if e.get("type") == "software_Package"]
+    assert stats.warnings.get("duplicate_spdxid") == 1
+    assert len(pkg_ids) == len(set(pkg_ids)) == stats.packages
