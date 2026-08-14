@@ -14,7 +14,9 @@ from spdx_python_model import v3_0_1 as m
 
 from spdx2to3 import convert, serialize
 
-EXAMPLE = Path(__file__).resolve().parents[1] / "examples" / "sample.spdx2.3.json"
+EXAMPLES_DIR = Path(__file__).resolve().parents[1] / "examples"
+EXAMPLE = EXAMPLES_DIR / "sample.spdx2.3.json"
+ALL_EXAMPLES = sorted(EXAMPLES_DIR.glob("*.spdx2.3.json"))
 
 
 @pytest.fixture(scope="module")
@@ -96,6 +98,34 @@ def test_licenses_and_checksums_preserved(converted):
 def test_no_warnings_on_clean_input(converted):
     _, stats, _ = converted
     assert stats.warnings == {}
+
+
+@pytest.mark.parametrize("example", ALL_EXAMPLES, ids=lambda p: p.name)
+def test_every_example_converts_and_validates(example):
+    """Every bundled example must convert, deserialize through the official
+    bindings, and preserve package/PURL/checksum counts with a valid graph."""
+    src = json.loads(example.read_text(encoding="utf-8"))
+    objset, stats = convert(src)
+    text = serialize(objset)
+    graph = json.loads(text)["@graph"]
+    assert json.loads(text)["@context"] == "https://spdx.org/rdf/3.0.1/spdx-context.jsonld"
+
+    # deserialization validates against the SPDX 3.0.1 schema
+    ds = m.SHACLObjectSet()
+    m.JSONLDDeserializer().read(io.StringIO(text), ds)
+
+    uniq_src_ids = len({p["SPDXID"] for p in src["packages"]})
+    pkg_ids = [e["spdxId"] for e in graph if e.get("type") == "software_Package"]
+    assert len(pkg_ids) == len(set(pkg_ids)) == uniq_src_ids == stats.packages
+
+    src_purls = len({
+        e.get("referenceLocator") for p in src["packages"]
+        for e in p.get("externalRefs", []) if e.get("referenceType") == "purl"
+    })
+    assert stats.purls == src_purls
+
+    src_hashes = sum(len(p.get("checksums", [])) for p in src["packages"])
+    assert stats.checksums == src_hashes
 
 
 def test_duplicate_spdxid_is_deduplicated(source):

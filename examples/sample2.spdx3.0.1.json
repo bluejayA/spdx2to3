@@ -1,0 +1,1035 @@
+{
+  "@context": "https://spdx.org/rdf/3.0.1/spdx-context.jsonld",
+  "@graph": [
+    {
+      "type": "SpdxDocument",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-DOCUMENT",
+      "dataLicense": "https://spdx.org/licenses/CC0-1.0",
+      "element": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SBOM",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-OperatingSystem-2443108926159a0b",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-fd1e0aab0ea83baa",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-daac60dec503344b",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-3248601911594b89",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-2b082744b04f6136",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-c1e81b027fccae",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-1d488eeed5a88feb",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-4ac4c9280ea95626",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-8ee9c0c104093ad0",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-970b26cbf93ef72a",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-6fe7208d6f21482b",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-36c2861e69e63cac",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-5a89465c8f7e381f",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-865dce959b53a6f5",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-c0a6152d9fbd382",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-0",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-1",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-2",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-3",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-4",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-5",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-6",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-7",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-8",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-9",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-10",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-11",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-12",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-13",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-14",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-15",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-16",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-17",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-18",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-19",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-0",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-1",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-2",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-3",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-4",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-5",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-6",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-7",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-8",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-9",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-10",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-11",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-12",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-13",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-14",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-15",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-16",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-17",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-18",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-19",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-20",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-21",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-22",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-23",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-24",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-25",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-26",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-27",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-2.0-only",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-3.0-only",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MPL-2.0-AND-MIT",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-Apache-2.0",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-License",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-AND-PSF-2.0",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-BSD-3-Clause",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-Apache-2.0-OR-BSD-3-Clause",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Agent-Organization-aquasecurity",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Agent-Tool-trivy-0.51.2"
+      ],
+      "profileConformance": [
+        "core",
+        "software",
+        "simpleLicensing"
+      ],
+      "rootElement": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SBOM"
+      ],
+      "creationInfo": "_:CreationInfo0",
+      "name": "registry.example.com/example/iam-service@sha256:0000000000000000000000000000000000000000000000000000000000000001"
+    },
+    {
+      "type": "CreationInfo",
+      "@id": "_:CreationInfo0",
+      "created": "2026-08-14T00:29:48Z",
+      "createdBy": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Agent-Organization-aquasecurity"
+      ],
+      "createdUsing": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Agent-Tool-trivy-0.51.2"
+      ],
+      "specVersion": "3.0.1"
+    },
+    {
+      "type": "software_Sbom",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SBOM",
+      "software_sbomType": [
+        "analyzed"
+      ],
+      "element": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-OperatingSystem-2443108926159a0b",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-fd1e0aab0ea83baa",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-daac60dec503344b",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-3248601911594b89",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-2b082744b04f6136",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-c1e81b027fccae",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-1d488eeed5a88feb",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-4ac4c9280ea95626",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-8ee9c0c104093ad0",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-970b26cbf93ef72a",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-6fe7208d6f21482b",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-36c2861e69e63cac",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-5a89465c8f7e381f",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-865dce959b53a6f5",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-c0a6152d9fbd382",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-0",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-1",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-2",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-3",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-4",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-5",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-6",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-7",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-8",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-9",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-10",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-11",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-12",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-13",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-14",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-15",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-16",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-17",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-18",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-19",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-0",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-1",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-2",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-3",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-4",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-5",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-6",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-7",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-8",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-9",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-10",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-11",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-12",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-13",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-14",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-15",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-16",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-17",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-18",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-19",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-20",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-21",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-22",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-23",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-24",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-25",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-26",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-27",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-2.0-only",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-3.0-only",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MPL-2.0-AND-MIT",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-Apache-2.0",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-License",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-AND-PSF-2.0",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-BSD-3-Clause",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT",
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-Apache-2.0-OR-BSD-3-Clause"
+      ],
+      "rootElement": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165"
+      ],
+      "creationInfo": "_:CreationInfo0",
+      "name": "registry.example.com/example/iam-service@sha256:0000000000000000000000000000000000000000000000000000000000000001"
+    },
+    {
+      "type": "Organization",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Agent-Organization-aquasecurity",
+      "creationInfo": "_:CreationInfo0",
+      "name": "aquasecurity"
+    },
+    {
+      "type": "Tool",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Agent-Tool-trivy-0.51.2",
+      "creationInfo": "_:CreationInfo0",
+      "name": "trivy-0.51.2"
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-Apache-2.0",
+      "simplelicensing_licenseExpression": "Apache-2.0",
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-Apache-2.0-OR-BSD-3-Clause",
+      "simplelicensing_licenseExpression": "Apache-2.0 OR BSD-3-Clause",
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-BSD-3-Clause",
+      "simplelicensing_licenseExpression": "BSD-3-Clause",
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-2.0-only",
+      "simplelicensing_licenseExpression": "GPL-2.0-only",
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-3.0-only",
+      "simplelicensing_licenseExpression": "GPL-3.0-only",
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT",
+      "simplelicensing_licenseExpression": "MIT",
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-AND-PSF-2.0",
+      "simplelicensing_licenseExpression": "MIT AND PSF-2.0",
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-License",
+      "simplelicensing_licenseExpression": "MIT-License",
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MPL-2.0-AND-MIT",
+      "simplelicensing_licenseExpression": "MPL-2.0 AND MIT",
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165",
+      "software_packageUrl": "pkg:oci/iam-service@sha256%3A0000000000000000000000000000000000000000000000000000000000000001?arch=amd64&repository_url=registry.example.com%2Fexample%2Fiam-service",
+      "software_attributionText": [
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000002",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000003",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000005",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000005",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000006",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000007",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000008",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000009",
+        "DiffID: sha256:000000000000000000000000000000000000000000000000000000000000000a",
+        "DiffID: sha256:000000000000000000000000000000000000000000000000000000000000000b",
+        "DiffID: sha256:000000000000000000000000000000000000000000000000000000000000000c",
+        "DiffID: sha256:000000000000000000000000000000000000000000000000000000000000000d",
+        "DiffID: sha256:000000000000000000000000000000000000000000000000000000000000000e",
+        "DiffID: sha256:000000000000000000000000000000000000000000000000000000000000000f",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000010",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000011",
+        "ImageID: sha256:0000000000000000000000000000000000000000000000000000000000000012",
+        "RepoDigest: registry.example.com/example/iam-service@sha256:0000000000000000000000000000000000000000000000000000000000000001",
+        "SchemaVersion: 2"
+      ],
+      "software_primaryPurpose": "container",
+      "creationInfo": "_:CreationInfo0",
+      "name": "registry.example.com/example/iam-service@sha256:0000000000000000000000000000000000000000000000000000000000000001"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-OperatingSystem-2443108926159a0b",
+      "software_packageVersion": "3.22.3",
+      "software_attributionText": [
+        "Class: os-pkgs",
+        "Type: alpine"
+      ],
+      "software_primaryPurpose": "operatingSystem",
+      "creationInfo": "_:CreationInfo0",
+      "name": "alpine"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-1d488eeed5a88feb",
+      "software_packageUrl": "pkg:apk/alpine/libcrypto3@3.5.7-r0?arch=x86_64&distro=3.22.3",
+      "software_packageVersion": "3.5.7-r0",
+      "software_sourceInfo": "built package from: openssl 3.5.7-r0",
+      "software_attributionText": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000008",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000015",
+        "PkgID: libcrypto3@3.5.7-r0",
+        "PkgType: alpine"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "libcrypto3",
+      "verifiedUsing": [
+        {
+          "type": "Hash",
+          "algorithm": "sha1",
+          "hashValue": "8a18f7dff609b38d87d4d1f35268eb4f877ca0f7"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-2b082744b04f6136",
+      "software_packageUrl": "pkg:apk/alpine/busybox@1.37.0-r20?arch=x86_64&distro=3.22.3",
+      "software_packageVersion": "1.37.0-r20",
+      "software_sourceInfo": "built package from: busybox 1.37.0-r20",
+      "software_attributionText": [
+        "LayerDiffID: sha256:000000000000000000000000000000000000000000000000000000000000000c",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000013",
+        "PkgID: busybox@1.37.0-r20",
+        "PkgType: alpine"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "busybox",
+      "verifiedUsing": [
+        {
+          "type": "Hash",
+          "algorithm": "sha1",
+          "hashValue": "3e9d75288280b3c492e91f30e126c2400d1701b3"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-3248601911594b89",
+      "software_packageUrl": "pkg:apk/alpine/apk-tools@2.14.10-r0?arch=x86_64&distro=3.22.3",
+      "software_packageVersion": "2.14.10-r0",
+      "software_sourceInfo": "built package from: apk-tools 2.14.10-r0",
+      "software_attributionText": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000003",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000014",
+        "PkgID: apk-tools@2.14.10-r0",
+        "PkgType: alpine"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "apk-tools",
+      "verifiedUsing": [
+        {
+          "type": "Hash",
+          "algorithm": "sha1",
+          "hashValue": "8c3bc422cccb2bad7084bbed7ff937be79961d60"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-36c2861e69e63cac",
+      "software_packageUrl": "pkg:pypi/markupsafe@3.0.3",
+      "software_packageVersion": "3.0.3",
+      "software_attributionText": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "MarkupSafe"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-4ac4c9280ea95626",
+      "software_packageUrl": "pkg:pypi/alembic@1.14.0",
+      "software_packageVersion": "1.14.0",
+      "software_attributionText": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "alembic"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-5a89465c8f7e381f",
+      "software_packageUrl": "pkg:pypi/pyjwt@2.13.0",
+      "software_packageVersion": "2.13.0",
+      "software_attributionText": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "PyJWT"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-6fe7208d6f21482b",
+      "software_packageUrl": "pkg:pypi/mako@1.3.12",
+      "software_packageVersion": "1.3.12",
+      "software_attributionText": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "Mako"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-865dce959b53a6f5",
+      "software_packageUrl": "pkg:pypi/pyyaml@6.0.2",
+      "software_packageVersion": "6.0.2",
+      "software_attributionText": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "PyYAML"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-8ee9c0c104093ad0",
+      "software_packageUrl": "pkg:pypi/sqlalchemy@2.0.36",
+      "software_packageVersion": "2.0.36",
+      "software_attributionText": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "SQLAlchemy"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-970b26cbf93ef72a",
+      "software_packageUrl": "pkg:pypi/greenlet@3.5.1",
+      "software_packageVersion": "3.5.1",
+      "software_attributionText": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "greenlet"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-c0a6152d9fbd382",
+      "software_packageUrl": "pkg:pypi/cryptography@50.0.0",
+      "software_packageVersion": "50.0.0",
+      "software_attributionText": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "cryptography"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-c1e81b027fccae",
+      "software_packageUrl": "pkg:apk/alpine/ca-certificates@20260611-r0?arch=x86_64&distro=3.22.3",
+      "software_packageVersion": "20260611-r0",
+      "software_sourceInfo": "built package from: ca-certificates 20260611-r0",
+      "software_attributionText": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000003",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000014",
+        "PkgID: ca-certificates@20260611-r0",
+        "PkgType: alpine"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "ca-certificates",
+      "verifiedUsing": [
+        {
+          "type": "Hash",
+          "algorithm": "sha1",
+          "hashValue": "f56301064c50957c1f73cdfef4c91dff33588584"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-daac60dec503344b",
+      "software_packageUrl": "pkg:apk/alpine/bash@5.2.37-r0?arch=x86_64&distro=3.22.3",
+      "software_packageVersion": "5.2.37-r0",
+      "software_sourceInfo": "built package from: bash 5.2.37-r0",
+      "software_attributionText": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000003",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000014",
+        "PkgID: bash@5.2.37-r0",
+        "PkgType: alpine"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "bash",
+      "verifiedUsing": [
+        {
+          "type": "Hash",
+          "algorithm": "sha1",
+          "hashValue": "e2e7691628b43701a0fe7228b8d986a7aeb58aa9"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-fd1e0aab0ea83baa",
+      "software_packageUrl": "pkg:apk/alpine/alpine-baselayout@3.7.0-r0?arch=x86_64&distro=3.22.3",
+      "software_packageVersion": "3.7.0-r0",
+      "software_sourceInfo": "built package from: alpine-baselayout 3.7.0-r0",
+      "software_attributionText": [
+        "LayerDiffID: sha256:000000000000000000000000000000000000000000000000000000000000000c",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000013",
+        "PkgID: alpine-baselayout@3.7.0-r0",
+        "PkgType: alpine"
+      ],
+      "software_primaryPurpose": "library",
+      "creationInfo": "_:CreationInfo0",
+      "name": "alpine-baselayout",
+      "verifiedUsing": [
+        {
+          "type": "Hash",
+          "algorithm": "sha1",
+          "hashValue": "29f99748eea1ffe01f70b34024dc45c46d211f8d"
+        }
+      ]
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-0",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-DOCUMENT",
+      "relationshipType": "describes",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-1",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-OperatingSystem-2443108926159a0b"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-10",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-970b26cbf93ef72a"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-11",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-6fe7208d6f21482b"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-12",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-36c2861e69e63cac"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-13",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-5a89465c8f7e381f"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-14",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-865dce959b53a6f5"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-15",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-c0a6152d9fbd382"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-16",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-4ac4c9280ea95626",
+      "relationshipType": "dependsOn",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-8ee9c0c104093ad0"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-17",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-4ac4c9280ea95626",
+      "relationshipType": "dependsOn",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-6fe7208d6f21482b"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-18",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-8ee9c0c104093ad0",
+      "relationshipType": "dependsOn",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-970b26cbf93ef72a"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-19",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-6fe7208d6f21482b",
+      "relationshipType": "dependsOn",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-36c2861e69e63cac"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-2",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-OperatingSystem-2443108926159a0b",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-fd1e0aab0ea83baa"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-3",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-OperatingSystem-2443108926159a0b",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-daac60dec503344b"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-4",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-OperatingSystem-2443108926159a0b",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-3248601911594b89"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-5",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-OperatingSystem-2443108926159a0b",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-2b082744b04f6136"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-6",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-OperatingSystem-2443108926159a0b",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-c1e81b027fccae"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-7",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-OperatingSystem-2443108926159a0b",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-1d488eeed5a88feb"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-8",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-4ac4c9280ea95626"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-9",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "contains",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-8ee9c0c104093ad0"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-0",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-fd1e0aab0ea83baa",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-2.0-only"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-1",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-fd1e0aab0ea83baa",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-2.0-only"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-10",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-1d488eeed5a88feb",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-Apache-2.0"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-11",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-1d488eeed5a88feb",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-Apache-2.0"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-12",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-4ac4c9280ea95626",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-License"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-13",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-4ac4c9280ea95626",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-License"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-14",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-8ee9c0c104093ad0",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-License"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-15",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-8ee9c0c104093ad0",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-License"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-16",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-970b26cbf93ef72a",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-AND-PSF-2.0"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-17",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-970b26cbf93ef72a",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-AND-PSF-2.0"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-18",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-6fe7208d6f21482b",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-License"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-19",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-6fe7208d6f21482b",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-License"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-2",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-daac60dec503344b",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-3.0-only"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-20",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-36c2861e69e63cac",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-BSD-3-Clause"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-21",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-36c2861e69e63cac",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-BSD-3-Clause"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-22",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-5a89465c8f7e381f",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-23",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-5a89465c8f7e381f",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-24",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-865dce959b53a6f5",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-License"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-25",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-865dce959b53a6f5",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MIT-License"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-26",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-c0a6152d9fbd382",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-Apache-2.0-OR-BSD-3-Clause"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-27",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-c0a6152d9fbd382",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-Apache-2.0-OR-BSD-3-Clause"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-3",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-daac60dec503344b",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-3.0-only"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-4",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-3248601911594b89",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-2.0-only"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-5",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-3248601911594b89",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-2.0-only"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-6",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-2b082744b04f6136",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-2.0-only"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-7",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-2b082744b04f6136",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-GPL-2.0-only"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-8",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-c1e81b027fccae",
+      "relationshipType": "hasDeclaredLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MPL-2.0-AND-MIT"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#Relationship-lic-9",
+      "from": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#SPDXRef-Package-c1e81b027fccae",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111#License-MPL-2.0-AND-MIT"
+      ],
+      "creationInfo": "_:CreationInfo0"
+    }
+  ]
+}

@@ -92,11 +92,15 @@ text = serialize(objset, pretty=True)
 - The conversion is **additive-faithful**: it will not invent data (e.g. hashes
   or licenses) the source SBOM did not contain.
 
-## Example
+## Examples
 
-See [`examples/`](examples/) for a synthetic
-[`sample.spdx2.3.json`](examples/sample.spdx2.3.json) and its converted output
-[`sample.spdx3.0.1.json`](examples/sample.spdx3.0.1.json).
+The [`examples/`](examples/) directory contains synthetic SBOMs (no real data)
+and their converted output:
+
+| input | shape | exercises |
+|-------|-------|-----------|
+| [`sample.spdx2.3.json`](examples/sample.spdx2.3.json) → [`sample.spdx3.0.1.json`](examples/sample.spdx3.0.1.json) | small Go app image (4 pkgs) | PURLs, purposes, MIT/Apache licenses |
+| [`sample2.spdx2.3.json`](examples/sample2.spdx2.3.json) → [`sample2.spdx3.0.1.json`](examples/sample2.spdx3.0.1.json) | Python/Alpine image (16 pkgs) | SHA1 checksums, apk + PyPI ecosystems, compound license expressions |
 
 ## Development
 

@@ -36,3 +36,6 @@ htmlcov/
 .idea/
 .vscode/
 *.swp
+
+# devflow plugin session artifacts
+devflow-docs/

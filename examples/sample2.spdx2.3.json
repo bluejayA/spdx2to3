@@ -1,0 +1,536 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "name": "registry.example.com/example/iam-service@sha256:0000000000000000000000000000000000000000000000000000000000000001",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://example.com/spdx/iam-service-0000aaaa-bbbb-cccc-dddd-eeeeffff1111",
+  "creationInfo": {
+    "created": "2026-08-14T00:29:48Z",
+    "creators": [
+      "Organization: aquasecurity",
+      "Tool: trivy-0.51.2"
+    ]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-ContainerImage-49410992c274a165",
+      "attributionTexts": [
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000002",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000003",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000005",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000005",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000006",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000007",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000008",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000009",
+        "DiffID: sha256:000000000000000000000000000000000000000000000000000000000000000a",
+        "DiffID: sha256:000000000000000000000000000000000000000000000000000000000000000b",
+        "DiffID: sha256:000000000000000000000000000000000000000000000000000000000000000c",
+        "DiffID: sha256:000000000000000000000000000000000000000000000000000000000000000d",
+        "DiffID: sha256:000000000000000000000000000000000000000000000000000000000000000e",
+        "DiffID: sha256:000000000000000000000000000000000000000000000000000000000000000f",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000010",
+        "DiffID: sha256:0000000000000000000000000000000000000000000000000000000000000011",
+        "ImageID: sha256:0000000000000000000000000000000000000000000000000000000000000012",
+        "RepoDigest: registry.example.com/example/iam-service@sha256:0000000000000000000000000000000000000000000000000000000000000001",
+        "SchemaVersion: 2"
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:oci/iam-service@sha256%3A0000000000000000000000000000000000000000000000000000000000000001?arch=amd64&repository_url=registry.example.com%2Fexample%2Fiam-service",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "name": "registry.example.com/example/iam-service@sha256:0000000000000000000000000000000000000000000000000000000000000001",
+      "primaryPackagePurpose": "CONTAINER"
+    },
+    {
+      "SPDXID": "SPDXRef-OperatingSystem-2443108926159a0b",
+      "attributionTexts": [
+        "Class: os-pkgs",
+        "Type: alpine"
+      ],
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "name": "alpine",
+      "primaryPackagePurpose": "OPERATING-SYSTEM",
+      "versionInfo": "3.22.3"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-fd1e0aab0ea83baa",
+      "attributionTexts": [
+        "LayerDiffID: sha256:000000000000000000000000000000000000000000000000000000000000000c",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000013",
+        "PkgID: alpine-baselayout@3.7.0-r0",
+        "PkgType: alpine"
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "29f99748eea1ffe01f70b34024dc45c46d211f8d"
+        }
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/alpine/alpine-baselayout@3.7.0-r0?arch=x86_64&distro=3.22.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2.0-only",
+      "licenseDeclared": "GPL-2.0-only",
+      "name": "alpine-baselayout",
+      "primaryPackagePurpose": "LIBRARY",
+      "sourceInfo": "built package from: alpine-baselayout 3.7.0-r0",
+      "supplier": "NOASSERTION",
+      "versionInfo": "3.7.0-r0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-daac60dec503344b",
+      "attributionTexts": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000003",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000014",
+        "PkgID: bash@5.2.37-r0",
+        "PkgType: alpine"
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e2e7691628b43701a0fe7228b8d986a7aeb58aa9"
+        }
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/alpine/bash@5.2.37-r0?arch=x86_64&distro=3.22.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-3.0-only",
+      "licenseDeclared": "GPL-3.0-only",
+      "name": "bash",
+      "primaryPackagePurpose": "LIBRARY",
+      "sourceInfo": "built package from: bash 5.2.37-r0",
+      "supplier": "NOASSERTION",
+      "versionInfo": "5.2.37-r0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-3248601911594b89",
+      "attributionTexts": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000003",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000014",
+        "PkgID: apk-tools@2.14.10-r0",
+        "PkgType: alpine"
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "8c3bc422cccb2bad7084bbed7ff937be79961d60"
+        }
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/alpine/apk-tools@2.14.10-r0?arch=x86_64&distro=3.22.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2.0-only",
+      "licenseDeclared": "GPL-2.0-only",
+      "name": "apk-tools",
+      "primaryPackagePurpose": "LIBRARY",
+      "sourceInfo": "built package from: apk-tools 2.14.10-r0",
+      "supplier": "NOASSERTION",
+      "versionInfo": "2.14.10-r0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-2b082744b04f6136",
+      "attributionTexts": [
+        "LayerDiffID: sha256:000000000000000000000000000000000000000000000000000000000000000c",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000013",
+        "PkgID: busybox@1.37.0-r20",
+        "PkgType: alpine"
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3e9d75288280b3c492e91f30e126c2400d1701b3"
+        }
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/alpine/busybox@1.37.0-r20?arch=x86_64&distro=3.22.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2.0-only",
+      "licenseDeclared": "GPL-2.0-only",
+      "name": "busybox",
+      "primaryPackagePurpose": "LIBRARY",
+      "sourceInfo": "built package from: busybox 1.37.0-r20",
+      "supplier": "NOASSERTION",
+      "versionInfo": "1.37.0-r20"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-c1e81b027fccae",
+      "attributionTexts": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000003",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000014",
+        "PkgID: ca-certificates@20260611-r0",
+        "PkgType: alpine"
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "f56301064c50957c1f73cdfef4c91dff33588584"
+        }
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/alpine/ca-certificates@20260611-r0?arch=x86_64&distro=3.22.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "MPL-2.0 AND MIT",
+      "licenseDeclared": "MPL-2.0 AND MIT",
+      "name": "ca-certificates",
+      "primaryPackagePurpose": "LIBRARY",
+      "sourceInfo": "built package from: ca-certificates 20260611-r0",
+      "supplier": "NOASSERTION",
+      "versionInfo": "20260611-r0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-1d488eeed5a88feb",
+      "attributionTexts": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000008",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000015",
+        "PkgID: libcrypto3@3.5.7-r0",
+        "PkgType: alpine"
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "8a18f7dff609b38d87d4d1f35268eb4f877ca0f7"
+        }
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/alpine/libcrypto3@3.5.7-r0?arch=x86_64&distro=3.22.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "libcrypto3",
+      "primaryPackagePurpose": "LIBRARY",
+      "sourceInfo": "built package from: openssl 3.5.7-r0",
+      "supplier": "NOASSERTION",
+      "versionInfo": "3.5.7-r0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-4ac4c9280ea95626",
+      "attributionTexts": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/alembic@1.14.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT-License",
+      "licenseDeclared": "MIT-License",
+      "name": "alembic",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "1.14.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-8ee9c0c104093ad0",
+      "attributionTexts": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/sqlalchemy@2.0.36",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT-License",
+      "licenseDeclared": "MIT-License",
+      "name": "SQLAlchemy",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "2.0.36"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-970b26cbf93ef72a",
+      "attributionTexts": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/greenlet@3.5.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT AND PSF-2.0",
+      "licenseDeclared": "MIT AND PSF-2.0",
+      "name": "greenlet",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "3.5.1"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-6fe7208d6f21482b",
+      "attributionTexts": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/mako@1.3.12",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT-License",
+      "licenseDeclared": "MIT-License",
+      "name": "Mako",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "1.3.12"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-36c2861e69e63cac",
+      "attributionTexts": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/markupsafe@3.0.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "name": "MarkupSafe",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "3.0.3"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-5a89465c8f7e381f",
+      "attributionTexts": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/pyjwt@2.13.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "name": "PyJWT",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "2.13.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-865dce959b53a6f5",
+      "attributionTexts": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/pyyaml@6.0.2",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT-License",
+      "licenseDeclared": "MIT-License",
+      "name": "PyYAML",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "6.0.2"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-c0a6152d9fbd382",
+      "attributionTexts": [
+        "LayerDiffID: sha256:0000000000000000000000000000000000000000000000000000000000000004",
+        "LayerDigest: sha256:0000000000000000000000000000000000000000000000000000000000000016",
+        "PkgType: python-pkg"
+      ],
+      "downloadLocation": "NONE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/cryptography@50.0.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0 OR BSD-3-Clause",
+      "licenseDeclared": "Apache-2.0 OR BSD-3-Clause",
+      "name": "cryptography",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "50.0.0"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-ContainerImage-49410992c274a165"
+    },
+    {
+      "spdxElementId": "SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-OperatingSystem-2443108926159a0b"
+    },
+    {
+      "spdxElementId": "SPDXRef-OperatingSystem-2443108926159a0b",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-fd1e0aab0ea83baa"
+    },
+    {
+      "spdxElementId": "SPDXRef-OperatingSystem-2443108926159a0b",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-daac60dec503344b"
+    },
+    {
+      "spdxElementId": "SPDXRef-OperatingSystem-2443108926159a0b",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-3248601911594b89"
+    },
+    {
+      "spdxElementId": "SPDXRef-OperatingSystem-2443108926159a0b",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-2b082744b04f6136"
+    },
+    {
+      "spdxElementId": "SPDXRef-OperatingSystem-2443108926159a0b",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-c1e81b027fccae"
+    },
+    {
+      "spdxElementId": "SPDXRef-OperatingSystem-2443108926159a0b",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-1d488eeed5a88feb"
+    },
+    {
+      "spdxElementId": "SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-4ac4c9280ea95626"
+    },
+    {
+      "spdxElementId": "SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-8ee9c0c104093ad0"
+    },
+    {
+      "spdxElementId": "SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-970b26cbf93ef72a"
+    },
+    {
+      "spdxElementId": "SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-6fe7208d6f21482b"
+    },
+    {
+      "spdxElementId": "SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-36c2861e69e63cac"
+    },
+    {
+      "spdxElementId": "SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-5a89465c8f7e381f"
+    },
+    {
+      "spdxElementId": "SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-865dce959b53a6f5"
+    },
+    {
+      "spdxElementId": "SPDXRef-ContainerImage-49410992c274a165",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-c0a6152d9fbd382"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-4ac4c9280ea95626",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-8ee9c0c104093ad0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-4ac4c9280ea95626",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-6fe7208d6f21482b"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8ee9c0c104093ad0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-970b26cbf93ef72a"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6fe7208d6f21482b",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-36c2861e69e63cac"
+    }
+  ]
+}
